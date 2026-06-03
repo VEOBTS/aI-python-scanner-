@@ -1,4 +1,4 @@
-# Quick AI Python Scanner
+# AI Python Scanner (in development)
 
 A lightweight command-line tool that uses Google's Gemini AI to scan your Python code for security vulnerabilities.
 
